@@ -143,8 +143,17 @@ h1 {
   height: 50vh;
 }
 
-.texto-boton {
-  width: 70%;
+.codigo-fila {
+  display: flex;
+  justify-content: space-around;
+}
+
+.codigo-css {
+  height: 35vh;
+}
+
+.codigo-html {
+  height: 23vh;
 }
 
 .color {
@@ -185,21 +194,6 @@ h1 {
 
 .rojo {
   background-color: #af2835;
-}
-
-.boton {
-  display: block;
-  width: 382px;
-  padding: 16px 18px;
-  background-color: #1953c6;
-  color: white;
-  border-radius: 12px;
-  text-align: center;
-  font-size: 16px;
-}
-
-.boton:hover {
-  background-color: #0f388f;
 }
 
 .proceso {
